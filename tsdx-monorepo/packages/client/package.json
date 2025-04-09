@@ -1,0 +1,36 @@
+{
+  "name": "trpc-client",
+  "version": "0.0.1",
+  "description": "TRPC Client lib",
+  "author": "KATT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mono/mono.git",
+    "directory": "packages/client"
+  },
+  "scripts": {
+    "start": "tsdx watch --tsconfig tsconfig.build.json --verbose --noClean",
+    "build": "tsdx build --tsconfig tsconfig.build.json",
+    "test": "tsdx test",
+    "lint": "tsdx lint",
+    "prepublish": "npm run build"
+  },
+  "main": "dist/index.js",
+  "module": "dist/react.esm.js",
+  "typings": "dist/index.d.ts",
+  "files": [
+    "README.md",
+    "dist"
+  ],
+  "dependencies": {
+    "@thefakeorg/utils": "^0.0.1",
+    "tslib": "^2.0.0"
+  },
+  "devDependencies": {
+    "react-query": "^3.5.16",
+    "trpc-server": "^0.0.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
