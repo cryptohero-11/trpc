@@ -1,3 +1,8 @@
+/**
+ * @deprecated
+ * TODO: remove in next major
+ */
+
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import type { APIGatewayProxyEvent, APIGatewayProxyEventV2 } from 'aws-lambda';
 import { z } from 'zod';
